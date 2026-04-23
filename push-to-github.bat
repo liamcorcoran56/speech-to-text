@@ -57,11 +57,14 @@ REM Stage all files (.gitignore will exclude Key.txt and config.json)
 git add .
 if errorlevel 1 ( echo [ERROR] git add failed. & pause & exit /b 1 )
 
-REM First commit
+REM First commit (skip gracefully if already committed)
 git commit -m "Initial commit — Speech-to-Text v0.2 (tray, indicator, settings, GitHub Actions)"
-if errorlevel 1 ( echo [ERROR] git commit failed. & pause & exit /b 1 )
+if errorlevel 1 (
+    echo Note: nothing new to commit, continuing with push...
+)
 
-REM Add remote
+REM Add remote (update URL if remote already exists)
+git remote remove origin 2>nul
 git remote add origin %REPO_URL%
 if errorlevel 1 ( echo [ERROR] git remote add failed. & pause & exit /b 1 )
 
