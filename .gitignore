@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.spec
+venv/
+.venv/
+env/
+
+# --- Secrets (NEVER commit these) ---
+Key.txt
+config.json
+
+# --- App runtime files ---
+speech_to_text.log
+*.log
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp

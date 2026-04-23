@@ -1,0 +1,14 @@
+# Runtime dependencies for Speech-to-Text portable .exe
+pynput>=1.7.7
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.26,<3
+requests>=2.31
+pywin32>=306 ; sys_platform == "win32"
+
+# Phase 2 — tray icon and indicator
+pystray>=0.19.5
+Pillow>=9.0
+
+# Build-only dep (installed into venv by build.bat)
+pyinstaller>=6.3

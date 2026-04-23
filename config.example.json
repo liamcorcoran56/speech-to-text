@@ -1,0 +1,22 @@
+{
+  "api_key": "gsk_your_key_here",
+  "hold_hotkey": "ctrl_r",
+  "toggle_hotkey": "<ctrl>+<alt>+d",
+  "style": "casual",
+  "use_cleanup": true,
+  "dictionary": {
+    "groq": "Groq",
+    "wispr": "Wispr Flow",
+    "pka": "PKA"
+  },
+  "prompts": {
+    "casual": "Clean up this transcription by removing filler words (um, uh, like, you know) and false starts. Add punctuation and keep the tone conversational and natural. Respond with ONLY the cleaned transcription, no preamble, no quotes.",
+    "formal": "Convert this transcription into formal, professional text. Remove all filler words, false starts, and repetitions. Add proper punctuation and capitalization. Maintain the original meaning while making it sound polished and professional. Respond with ONLY the cleaned transcription, no preamble, no quotes.",
+    "funny": "Take this transcription and clean it up by removing filler words. Add punctuation and inject some humor while maintaining the core message. Make it entertaining! Respond with ONLY the cleaned transcription, no preamble, no quotes.",
+    "custom": "Clean up this transcription by removing filler words, false starts, and adding proper punctuation. Respond with ONLY the cleaned transcription, no preamble, no quotes."
+  },
+  "min_recording_ms": 300,
+  "llm_model": "llama-3.3-70b-versatile",
+  "whisper_model": "whisper-large-v3",
+  "restore_clipboard_delay_ms": 400
+}
